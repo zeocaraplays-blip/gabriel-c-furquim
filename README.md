@@ -22,8 +22,17 @@ Desenvolvi um sistema ponta a ponta que simula uma operação real com **100+ fu
 
 ---
 
+---
+
 ### 📫 Vamos nos conectar?
-- [LinkedIn](https://www.linkedin.com/in/gabriel-c-furquim)
-- 📍 Pouso Alegre, MG (Disponível para remoto)
-  📍 São Paulo, SP
+
+Fique à vontade para entrar em contato comigo para oportunidades, parcerias ou troca de conhecimentos técnicos:
+
+- 📧 **E-mail:** [gabrielfurquim11@outlook.com](mailto:gabrielfurquim11@outlook.com)
+- 📱 **WhatsApp / Celular:** [+55 (35) 99158-0967](https://wa.me/5535991580967)
+- 💼 **LinkedIn:** [linkedin.com/in/gabriel-c-furquim](https://www.linkedin.com/in/gabriel-c-furquim)
+- 📍 **Localização:** Pouso Alegre, MG; São Paulo, SP (Disponível para atuação presencial, híbrida ou remota)
+
+---
+
 *"Seja sempre um estudante de si mesmo."*
